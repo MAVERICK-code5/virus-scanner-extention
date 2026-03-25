@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Tommy Scanner",
+  "version": "1.0",
+  "description": "Scans downloaded files for malware before allowing download.",
+
+"permissions": ["downloads", "notifications", "storage"],
+
+  "host_permissions": [
+    "https://www.virustotal.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tommy Scanner",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png",
+      "128": "icon.png"
+    }
+  },
+
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  }
+}

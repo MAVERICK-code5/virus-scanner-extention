@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tommy Scanner</title>
+  <style>
+    body {
+      width: 250px;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    h2 {
+      margin-bottom: 10px;
+      color: #38bdf8;
+    }
+
+    .status {
+      margin: 15px 0;
+      padding: 10px;
+      border-radius: 8px;
+      background: #1e293b;
+    }
+
+    .safe { color: #22c55e; }
+    .danger { color: #ef4444; }
+    .scanning { color: #facc15; }
+
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      background: #38bdf8;
+      color: black;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>🛡 Tommy Scanner</h2>
+
+  <div class="status" id="statusBox">
+    <p class="scanning">Loading...</p>
+  </div>
+
+  <button id="refreshBtn">Refresh Status</button>
+
+  <!-- ✅ NO INLINE JS -->
+  <script src="popup.js"></script>
+
+</body>
+</html>
